@@ -1,0 +1,4 @@
+//MO031-032.TXT ANA00031 TO ANA00032
+ConfigComm		TAR	341	nouvelle taille enregistrement : 341
+ConfigComm	nomPort	NNR	NumPort	ATTENTION : la rubrique NumPort a pour nouveau nom nomPort
+ConfigComm	Parite	CNW	Entier sur 4 octets$Chaîne	la rubrique Parite a pour nouveau type Entier sur 4 octets

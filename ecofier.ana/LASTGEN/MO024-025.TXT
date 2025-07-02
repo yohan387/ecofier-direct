@@ -1,0 +1,3 @@
+//MO024-025.TXT ANA00024 TO ANA00025
+Pesee		TAR	605	nouvelle taille enregistrement : 605
+Pesee	IDClient	RUB+		IDClient est une nouvelle clé

@@ -1,0 +1,2 @@
+//MO040-041.TXT ANA00040 TO ANA00041
+bvf	PremiereConnexion	NNR	PremiereConnexio	ATTENTION : la rubrique PremiereConnexio a pour nouveau nom PremiereConnexion

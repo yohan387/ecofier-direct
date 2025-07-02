@@ -1,0 +1,5 @@
+//MO041-042.TXT ANA00041 TO ANA00042
+bvf		TAR	103	nouvelle taille enregistrement : 103
+bvf	Identifiant	RUB+		Identifiant est une nouvelle clé
+bvf	CleInstallation	RUB+		CleInstallation est une nouvelle clé
+bvf	CLK_Identifiant_CleInstallation	RUB+		CLK_Identifiant_CleInstallation est une nouvelle clé

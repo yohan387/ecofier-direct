@@ -1,0 +1,3 @@
+//MO017-018.TXT ANA00017 TO ANA00018
+Pesee	Refraction	CLEN*		la rubrique Refraction est maintenant une clé
+Contrainte_Refraction_Pesee		NWL	Refraction (ValeurAffichee) et Pesee (Refraction)	Nouvelle liaison entre les fichiers Refraction (ValeurAffichee) et Pesee (Refraction)

@@ -1,0 +1,3 @@
+//MO063-064.TXT ANA00063 TO ANA00064
+bvf		TAR	113	nouvelle taille enregistrement : 113
+bvf	CodeActivationPermanente	RUB+		CodeActivationPermanente est une nouvelle clé

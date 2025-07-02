@@ -1,0 +1,4 @@
+//MO014-015.TXT ANA00014 TO ANA00015
+Pesee		TAR	578	nouvelle taille enregistrement : 578
+Pesee	statusPesee	RUB+		statusPesee est une nouvelle rubrique
+Pesee	motifAnnulation	RUB+		motifAnnulation est une nouvelle rubrique

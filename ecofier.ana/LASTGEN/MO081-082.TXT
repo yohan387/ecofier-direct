@@ -1,0 +1,2 @@
+//MO081-082.TXT ANA00081 TO ANA00082
+InfosEntreprise	localisation	NNR	localisatio	ATTENTION : la rubrique localisatio a pour nouveau nom localisation

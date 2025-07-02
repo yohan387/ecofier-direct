@@ -1,0 +1,3 @@
+//MO068-069.TXT ANA00068 TO ANA00069
+bvf		TAR	114	nouvelle taille enregistrement : 114
+bvf	DejaPaye	RUB+		DejaPaye est une nouvelle rubrique

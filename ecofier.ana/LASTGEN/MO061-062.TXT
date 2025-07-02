@@ -1,0 +1,2 @@
+//MO061-062.TXT ANA00061 TO ANA00062
+bvf	PremiereConnexio	NNR	PremiereConnexion	ATTENTION : la rubrique PremiereConnexion a pour nouveau nom PremiereConnexio

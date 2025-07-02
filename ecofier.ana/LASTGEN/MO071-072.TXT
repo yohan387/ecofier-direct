@@ -1,0 +1,7 @@
+//MO071-072.TXT ANA00071 TO ANA00072
+bvf		TAR	98	nouvelle taille enregistrement : 98
+bvf	CleActivation	NNR	CleInstallation	ATTENTION : la clé CleInstallation a pour nouveau nom CleActivation
+bvf	CodeActivationPermanente	RUB-		la clé CodeActivationPermanente est supprimée
+bvf	Identifiant	RUB-		la clé Identifiant est supprimée
+bvf	CLK_Identifiant_CleInstallation	RUB-		la clé CLK_Identifiant_CleInstallation est supprimée
+bvf	PremiereConnexion	RUB-		la rubrique PremiereConnexion est supprimée

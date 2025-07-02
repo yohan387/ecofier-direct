@@ -1,0 +1,3 @@
+//MO021-022.TXT ANA00021 TO ANA00022
+Pesee		TAR	548	nouvelle taille enregistrement : 548
+Pesee	statusPesee	CNW	Chaîne$Entier non signé sur 1 octet	la rubrique statusPesee a pour nouveau type Chaîne

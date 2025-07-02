@@ -1,0 +1,3 @@
+//MO025-026.TXT ANA00025 TO ANA00026
+Pesee		TAR	554	nouvelle taille enregistrement : 554
+Pesee	Destination	RUB-		la rubrique Destination est supprimée

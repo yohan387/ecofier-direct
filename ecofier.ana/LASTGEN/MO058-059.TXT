@@ -1,0 +1,4 @@
+//MO058-059.TXT ANA00058 TO ANA00059
+bvf		TAR	102	nouvelle taille enregistrement : 102
+bvf	Expiration	NNR	Expiratio	ATTENTION : la rubrique Expiratio a pour nouveau nom Expiration
+bvf	PremiereConnexion	RUB-		la rubrique PremiereConnexion est supprimée

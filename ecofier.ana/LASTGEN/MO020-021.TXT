@@ -1,0 +1,4 @@
+//MO020-021.TXT ANA00020 TO ANA00021
+Pesee		TAR	528	nouvelle taille enregistrement : 528
+Pesee	statusPesee	CNW	Entier non signé sur 1 octet$Chaîne	la rubrique statusPesee a pour nouveau type Entier non signé sur 1 octet
+Pesee	statusPesee	RRN		

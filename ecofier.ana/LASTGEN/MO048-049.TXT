@@ -1,0 +1,17 @@
+//MO048-049.TXT ANA00048 TO ANA00049
+ContenantPesee		TAR	64	nouvelle taille enregistrement : 64
+ContenantPesee	Tare	RUB-		la rubrique Tare est supprimée
+Pesee		TAR	1049	nouvelle taille enregistrement : 1049
+Pesee	Provenance	TAI+	50	la rubrique Provenance a comme nouvelle taille 101 au lieu de 51
+Pesee	Client	NNR	IDClient	ATTENTION : la clé IDClient a pour nouveau nom Client
+Pesee	Client	CNW	Chaîne$Entier sur 8 octets	la rubrique Client a pour nouveau type Chaîne
+Pesee	Representant	TAI+	50	la rubrique Representant a comme nouvelle taille 101 au lieu de 51
+Pesee	Transporteur	TAI+	50	la rubrique Transporteur a comme nouvelle taille 101 au lieu de 51
+Pesee	ContenantPesee	TAI+	50	la rubrique ContenantPesee a comme nouvelle taille 101 au lieu de 51
+Pesee	Produit	NNR	IDProduitClient	ATTENTION : la clé IDProduitClient a pour nouveau nom Produit
+Pesee	Produit	CNW	Chaîne$Entier sur 8 octets	la rubrique Produit a pour nouveau type Chaîne
+Pesee	RefPiece	TAI+	50	la rubrique RefPiece a comme nouvelle taille 101 au lieu de 51
+ProduitClient		FIC-	ProduitClient	Fichier supprimé ProduitClient
+Contrainte_Client_PrixTransactions		DEL	Client (IDClient) et ProduitClient (IDClient)	Liaison supprimée entre les fichiers Client (IDClient) et ProduitClient (IDClient)
+Contrainte_Produit_PrixTransactions		DEL	Produit (IDProduit) et ProduitClient (IDProduit)	Liaison supprimée entre les fichiers Produit (IDProduit) et ProduitClient (IDProduit)
+Contrainte_ProduitClient_Pesee		DEL	ProduitClient (IDProduitClient) et Pesee (IDProduitClient)	Liaison supprimée entre les fichiers ProduitClient (IDProduitClient) et Pesee (IDProduitClient)

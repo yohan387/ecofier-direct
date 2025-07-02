@@ -1,0 +1,6 @@
+//MO033-034.TXT ANA00033 TO ANA00034
+Pesee		TAR	613	nouvelle taille enregistrement : 613
+Pesee	ContenantPesee	NNR	IDContenantPesee	ATTENTION : la clé IDContenantPesee a pour nouveau nom ContenantPesee
+Pesee	ContenantPesee	CNW	Chaîne$Entier sur 4 octets	la rubrique ContenantPesee a pour nouveau type Chaîne
+Contrainte_ContenantPesee_Pesee		DEL	ContenantPesee (IDContenantPesee) et Pesee (IDContenantPesee)	Liaison supprimée entre les fichiers ContenantPesee (IDContenantPesee) et Pesee (IDContenantPesee)
+Contrainte_Refraction_Pesee		DEL	Refraction (ValeurAffichee) et Pesee (Refraction)	Liaison supprimée entre les fichiers Refraction (ValeurAffichee) et Pesee (Refraction)

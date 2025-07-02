@@ -1,0 +1,3 @@
+//MO059-060.TXT ANA00059 TO ANA00060
+bvf		TAR	103	nouvelle taille enregistrement : 103
+bvf	PremiereConnexio	RUB+		PremiereConnexio est une nouvelle rubrique

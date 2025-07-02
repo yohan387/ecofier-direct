@@ -1,0 +1,4 @@
+//MO036-037.TXT ANA00036 TO ANA00037
+bvf		TAR	74	nouvelle taille enregistrement : 74
+bvf	IdentifiantSysteme	NNR	MacléInstall	ATTENTION : la clé MacléInstall a pour nouveau nom IdentifiantSysteme
+bvf	IdentifiantSysteme	TAI+	34	la rubrique IdentifiantSysteme a comme nouvelle taille 51 au lieu de 17

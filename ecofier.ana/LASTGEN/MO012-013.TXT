@@ -1,0 +1,8 @@
+//MO012-013.TXT ANA00012 TO ANA00013
+ProduitClient		NNF*	PrixTransactions	nouveau nom ProduitClient
+Pesee		NFI		nouveau fichier
+Contrainte_Utilisateur_Pesee		NWL	Utilisateur (IDLogin) et Pesee (IDLogin)	Nouvelle liaison entre les fichiers Utilisateur (IDLogin) et Pesee (IDLogin)
+Contrainte_ContenantPesee_Pesee		NWL	ContenantPesee (IDContenantPesee) et Pesee (IDContenantPesee)	Nouvelle liaison entre les fichiers ContenantPesee (IDContenantPesee) et Pesee (IDContenantPesee)
+Contrainte_ProduitClient_Pesee		NWL	ProduitClient (IDPrixTransactions) et Pesee (IDPrixTransactions)	Nouvelle liaison entre les fichiers ProduitClient (IDPrixTransactions) et Pesee (IDPrixTransactions)
+ProduitClient		FRN		
+Pesee		FRN		

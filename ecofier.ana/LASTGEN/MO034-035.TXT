@@ -1,0 +1,10 @@
+//MO034-035.TXT ANA00034 TO ANA00035
+ConfigComm		TAR	74	nouvelle taille enregistrement : 74
+ConfigComm	DemandePois	RUB-		la rubrique DemandePois est supprimée
+ConfigComm	Delai	RUB-		la rubrique Delai est supprimée
+ConfigComm	CaractereDebut	RUB-		la rubrique CaractereDebut est supprimée
+ConfigComm	CaractereFin	RUB-		la rubrique CaractereFin est supprimée
+ConfigComm	Trame	RUB-		la rubrique Trame est supprimée
+ConfigComm	MAZ	RUB-		la rubrique MAZ est supprimée
+ConfigComm	LePas	RUB-		la rubrique LePas est supprimée
+ConfigComm	NbreCaracteres	RUB-		la rubrique NbreCaracteres est supprimée

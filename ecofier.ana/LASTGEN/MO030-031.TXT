@@ -1,0 +1,8 @@
+//MO030-031.TXT ANA00030 TO ANA00031
+Pesee		TAR	566	nouvelle taille enregistrement : 566
+Pesee	DateP1	CLEN*		la rubrique DateP1 est maintenant une clé
+Pesee	DateP1	CNW	Date (aaaammjj)$Date et Heure (aaaammjjhhmmssccc)	la rubrique DateP1 a pour nouveau type Date (aaaammjj)
+Pesee	DateP2	CLEN*		la rubrique DateP2 est maintenant une clé
+Pesee	DateP2	CNW	Date (aaaammjj)$Date et Heure (aaaammjjhhmmssccc)	la rubrique DateP2 a pour nouveau type Date (aaaammjj)
+Pesee	HeureP1	RUB+		HeureP1 est une nouvelle clé
+Pesee	HeureP2	RUB+		HeureP2 est une nouvelle clé

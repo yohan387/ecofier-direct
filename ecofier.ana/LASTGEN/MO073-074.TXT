@@ -1,0 +1,3 @@
+//MO073-074.TXT ANA00073 TO ANA00074
+bvf		TAR	103	nouvelle taille enregistrement : 103
+bvf	CodeReinitialisationTentative	RUB+		CodeReinitialisationTentative est une nouvelle clé

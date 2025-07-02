@@ -1,0 +1,4 @@
+//MO022-023.TXT ANA00022 TO ANA00023
+Pesee		TAR	546	nouvelle taille enregistrement : 546
+Pesee	DateP1	CNW	Date et Heure (aaaammjjhhmmssccc)$Date (aaaammjj)	la rubrique DateP1 a pour nouveau type Date et Heure (aaaammjjhhmmssc
+Pesee	DateP2	CNW	Date et Heure (aaaammjjhhmmssccc)$Date (aaaammjj)	la rubrique DateP2 a pour nouveau type Date et Heure (aaaammjjhhmmssc

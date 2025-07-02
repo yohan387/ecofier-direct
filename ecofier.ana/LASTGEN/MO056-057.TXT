@@ -1,0 +1,3 @@
+//MO056-057.TXT ANA00056 TO ANA00057
+ConfigComm		TAR	74	nouvelle taille enregistrement : 74
+ConfigComm	LePas	RUB+		LePas est une nouvelle rubrique

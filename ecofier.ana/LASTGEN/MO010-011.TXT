@@ -1,0 +1,3 @@
+//MO010-011.TXT ANA00010 TO ANA00011
+Refraction		TAR	63	nouvelle taille enregistrement : 63
+Refraction	EnPourcentage	RUB+		EnPourcentage est une nouvelle rubrique

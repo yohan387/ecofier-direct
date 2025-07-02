@@ -1,0 +1,4 @@
+//MO070-071.TXT ANA00070 TO ANA00071
+bvf		TAR	118	nouvelle taille enregistrement : 118
+bvf		IDE+*		fichier avec identifiant
+bvf	ID	RUB+		ID est une nouvelle clé

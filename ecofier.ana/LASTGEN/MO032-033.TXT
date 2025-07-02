@@ -1,0 +1,3 @@
+//MO032-033.TXT ANA00032 TO ANA00033
+ConfigComm		TAR	342	nouvelle taille enregistrement : 342
+ConfigComm	numPort	RUB+		numPort est une nouvelle rubrique

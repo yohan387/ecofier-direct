@@ -1,0 +1,3 @@
+//MO015-016.TXT ANA00015 TO ANA00016
+ProduitClient	IDProduitClient	NNR	IDPrixTransactions	ATTENTION : la clé IDPrixTransactions a pour nouveau nom IDProduitClient
+Pesee	IDProduitClient	NNR	IDPrixTransactions	ATTENTION : la clé IDPrixTransactions a pour nouveau nom IDProduitClient

@@ -1,0 +1,6 @@
+//MO037-038.TXT ANA00037 TO ANA00038
+Client		FRN		
+Produit		FRN		
+ConfigComm		FRN		
+Refraction		FRN		
+InfosEntreprise		FRN		
