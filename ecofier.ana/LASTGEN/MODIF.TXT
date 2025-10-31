@@ -1,2 +1,4 @@
-//MO080-081.TXT ANA00080 TO ANA00081
-InfosEntreprise	localisatio	NNR	localisation	ATTENTION : la rubrique localisation a pour nouveau nom localisatio
+//MO096-097.TXT ANA00096 TO ANA00097
+Pesee		TAR	1413	nouvelle taille enregistrement : 1413
+Pesee	Refraction	RUB-		la clé Refraction est supprimée
+Pesee	PoidsRefracte	RUB-		la rubrique PoidsRefracte est supprimée

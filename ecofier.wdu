@@ -49,19 +49,12 @@ FEN_Fiche_Sélecteur_période.wdw
 GABARITS\WD\200 ACTIVANDROID 5\ACTIVANDROID 5_EDT.PNG
 GABARITS\WD\200 ACTIVANDROID 5\ACTIVANDROID 5_TABLE_COLTITLE.PNG
 FEN_EffectuerPesee.wdw
-ACTUALISER1.PNG
-CBOX_A063.PNG
-IMG-AVERTISSEMENT.SVG
-PLUS1.PNG
 RETOUR1.PNG
 SUIVANT.GIF
-SUIVANT.PNG
-SUPPRIMER1.PNG
 VALIDER.PNG
 VALIDER1.PNG
 COL_ProcéduresGlobales.wdg
 FEN_AffichagePoidsClient.wdw
-GABARITS\WD\250 PHOENIX\PHOENIX_SPLITER_GRIP_H.PNG
 REQ_ProduitDunClient.WDR
 REQ_PeseeEnAttente.WDR
 REQ_InfosDunePesee.WDR
@@ -73,6 +66,7 @@ IMPRIMANTE.PNG
 FEN_Fiche_Motif_annulation.wdw
 REQ_NbrePeseePeriodeUtilisateur.WDR
 FI_Statistiques.wdw
+CBOX_A063.PNG
 LOUPE.PNG
 LOUPE1.PNG
 FI_Accueil.wdw
@@ -93,6 +87,7 @@ FEN_DesactiverExpiration.wdw
 ANNULER1.PNG
 FEN_Note.wdw
 ETAT_PeseeSelonPeriode.wde
+FEN_Fiche_Type_de_véhicule.wdw
 ecofier.wdy
 Gabarits\WD\220 Material Design Blue Grey\Material Design Blue Grey.wdy
 Gabarits\WD\220 Material Design Blue Grey\MATERIAL DESIGN BLUE GREY_BG_SHEET.PNG

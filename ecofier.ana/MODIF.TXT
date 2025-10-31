@@ -1,2 +1,3 @@
-//MO081-082.TXT ANA00081 TO ANA00082
-InfosEntreprise	localisation	NNR	localisatio	ATTENTION : la rubrique localisatio a pour nouveau nom localisation
+//MO097-098.TXT ANA00097 TO ANA00098
+ContenantPesee		TAR	170	nouvelle taille enregistrement : 170
+ContenantPesee	PoidsAVide	RUB+		PoidsAVide est une nouvelle rubrique

@@ -1,0 +1,4 @@
+//MO096-097.TXT ANA00096 TO ANA00097
+Pesee		TAR	1413	nouvelle taille enregistrement : 1413
+Pesee	Refraction	RUB-		la clé Refraction est supprimée
+Pesee	PoidsRefracte	RUB-		la rubrique PoidsRefracte est supprimée

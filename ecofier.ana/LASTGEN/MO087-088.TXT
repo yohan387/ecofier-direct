@@ -1,0 +1,5 @@
+//MO087-088.TXT ANA00087 TO ANA00088
+ContenantPesee	TypeVehicule	RUB+		TypeVehicule est une nouvelle clé
+ContenantPesee	type	RUB-		la rubrique type est supprimée
+Contrainte_TypeContenantPesee_ContenantPesee		NWL	TypeContenantPesee (Nom) et ContenantPesee (TypeVehicule)	Nouvelle liaison entre les fichiers TypeContenantPesee (Nom) et ContenantPesee (TypeVehicule)
+Contrainte_TypeContenantPesee_ContenantPesee		DEL	TypeContenantPesee (Nom) et ContenantPesee (Nom)	Liaison supprimée entre les fichiers TypeContenantPesee (Nom) et ContenantPesee (Nom)

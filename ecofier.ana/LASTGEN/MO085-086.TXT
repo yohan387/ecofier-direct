@@ -1,0 +1,3 @@
+//MO085-086.TXT ANA00085 TO ANA00086
+Pesee		TAR	1111	nouvelle taille enregistrement : 1111
+Pesee	ee	RUB-		la rubrique ee est supprimée

@@ -1,0 +1,3 @@
+//MO097-098.TXT ANA00097 TO ANA00098
+ContenantPesee		TAR	170	nouvelle taille enregistrement : 170
+ContenantPesee	PoidsAVide	RUB+		PoidsAVide est une nouvelle rubrique

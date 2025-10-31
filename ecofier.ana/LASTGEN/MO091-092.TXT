@@ -1,0 +1,6 @@
+//MO091-092.TXT ANA00091 TO ANA00092
+Pesee		TAR	1417	nouvelle taille enregistrement : 1417
+Pesee	navire	RUB+		navire est une nouvelle rubrique
+Pesee	numbl	RUB+		numbl est une nouvelle rubrique
+Pesee	numconteneur	RUB+		numconteneur est une nouvelle rubrique
+Pesee	transitaire	RUB+		transitaire est une nouvelle rubrique

@@ -1,0 +1,9 @@
+//MO086-087.TXT ANA00086 TO ANA00087
+ContenantPesee		TAR	166	nouvelle taille enregistrement : 166
+ContenantPesee	type	RUB+		type est une nouvelle rubrique
+ContenantPesee	proprietaire	RUB+		proprietaire est une nouvelle rubrique
+Pesee		TAR	1213	nouvelle taille enregistrement : 1213
+Pesee	PoidsBrut	RUB+		PoidsBrut est une nouvelle rubrique
+Pesee	PoidsDeclare	RUB+		PoidsDeclare est une nouvelle rubrique
+TypeContenantPesee		NFI		nouveau fichier
+Contrainte_TypeContenantPesee_ContenantPesee		NWL	TypeContenantPesee (Nom) et ContenantPesee (Nom)	Nouvelle liaison entre les fichiers TypeContenantPesee (Nom) et ContenantPesee (Nom)

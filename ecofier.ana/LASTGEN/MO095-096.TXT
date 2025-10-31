@@ -1,0 +1,2 @@
+//MO095-096.TXT ANA00095 TO ANA00096
+Fournisseur	Adresse	NNR	Adresss	ATTENTION : la rubrique Adresss a pour nouveau nom Adresse

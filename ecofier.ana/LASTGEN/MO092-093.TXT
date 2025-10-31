@@ -1,0 +1,5 @@
+//MO092-093.TXT ANA00092 TO ANA00093
+Pesee		TAR	1468	nouvelle taille enregistrement : 1468
+Pesee	Destination	RUB+		Destination est une nouvelle rubrique
+Destination		NFI		nouveau fichier
+Destination		FRN		
